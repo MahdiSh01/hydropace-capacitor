@@ -22,12 +22,12 @@ jobs:
 
       - name: Install dependencies & build web app
         run: |
-          npm install
-          npm run build
+          npm install --legacy-peer-deps
+          npx vite build
 
       - name: Wrap with Capacitor & build Android APK
         run: |
-          npm install @capacitor/core @capacitor/cli @capacitor/android
+          npm install --legacy-peer-deps @capacitor/core @capacitor/cli @capacitor/android
           npx cap init HydroPace com.hydropace.app --web-dir dist
           npx cap add android
           npx cap sync android
