@@ -1,0 +1,86 @@
+[
+  {
+    "id": "tip-morning-rehydrate",
+    "kind": "Health tip",
+    "text": "Drinking a full glass of water within 20 minutes of waking replaces overnight respiratory fluid loss and helps restore morning alertness before your first coffee.",
+    "attribution": "Hydration Habit Guide"
+  },
+  {
+    "id": "quote-small-sips",
+    "kind": "Motivational quote",
+    "text": "Consistency beats intensity—three deliberate refills spaced across the day effortlessly outperform catching up at midnight.",
+    "attribution": "HydroPace Daily"
+  },
+  {
+    "id": "tip-mild-dehydration-focus",
+    "kind": "Health tip",
+    "text": "Even a 1–2% drop in body water can noticeably reduce working memory, reaction time, and afternoon concentration.",
+    "attribution": "Sports Nutrition Review"
+  },
+  {
+    "id": "tip-walk-and-sip",
+    "kind": "Health tip",
+    "text": "Pair every brisk 15-minute walk with a quick refill right afterward—anchoring hydration to movement makes hitting both daily targets automatic.",
+    "attribution": "Active Recovery Notes"
+  },
+  {
+    "id": "quote-energy-foundation",
+    "kind": "Motivational quote",
+    "text": "Water is the quietest performance enhancer you own: steady hydration keeps every step lighter and every hour clearer.",
+    "attribution": "HydroPace Daily"
+  },
+  {
+    "id": "tip-temperature-absorption",
+    "kind": "Health tip",
+    "text": "Cool or room-temperature water is often easier to drink in larger, steady volumes like 800 ml than ice-cold drinks during busy work blocks.",
+    "attribution": "Clinical Hydration Basics"
+  },
+  {
+    "id": "tip-thirst-lag",
+    "kind": "Health tip",
+    "text": "Thirst signals typically lag behind mild fluid depletion—using timed visual reminders on your home screen helps you stay ahead of fatigue.",
+    "attribution": "Physiology Primer"
+  },
+  {
+    "id": "quote-rhythm-routine",
+    "kind": "Motivational quote",
+    "text": "You do not rise to the level of your hydration goals; you fall to the visibility of your water bottle.",
+    "attribution": "Habit Architecture"
+  },
+  {
+    "id": "tip-meal-pairing",
+    "kind": "Health tip",
+    "text": "Finishing one refill before lunch and another by mid-afternoon keeps hydration smoothly distributed and prevents late-evening sleep disruptions.",
+    "attribution": "Sleep & Recovery Lab"
+  },
+  {
+    "id": "tip-electrolyte-balance",
+    "kind": "Health tip",
+    "text": "On days when your step count climbs well past your daily goal or temperatures rise, pairing water with water-rich fruit or a pinch of electrolytes improves retention.",
+    "attribution": "Endurance Hydration Notes"
+  },
+  {
+    "id": "quote-one-tap",
+    "kind": "Motivational quote",
+    "text": "One tap, one full bottle, one calmer afternoon—small daily promises kept build lasting momentum.",
+    "attribution": "HydroPace Daily"
+  },
+  {
+    "id": "tip-joint-lubrication",
+    "kind": "Health tip",
+    "text": "Cartilage is roughly 70–80% water; steady daily hydration supports comfortable joints and smoother recovery after high-step days.",
+    "attribution": "Movement & Joint Health"
+  },
+  {
+    "id": "tip-afternoon-slump",
+    "kind": "Health tip",
+    "text": "Before reaching for an extra snack at 3 PM, try drinking 300–500 ml of water—mild dehydration frequently mimics midday hunger and sluggishness.",
+    "attribution": "Everyday Wellness"
+  },
+  {
+    "id": "quote-clarity",
+    "kind": "Motivational quote",
+    "text": "Clear mind, steady stride, full glass—take a breath and give your body what it quietly asked for.",
+    "attribution": "HydroPace Daily"
+  }
+]

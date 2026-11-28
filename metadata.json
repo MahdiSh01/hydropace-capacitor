@@ -1,0 +1,6 @@
+{
+  "name": "HydroPace",
+  "description": "Material You Android home-screen hydration and step-goal widget simulator, companion daily tracker, and Jetpack Glance Kotlin code exporter.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
