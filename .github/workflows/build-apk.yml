@@ -13,16 +13,17 @@ jobs:
 
       - uses: actions/setup-node@v4
         with:
-          node-version: '20'
+          node-version: '22'
 
       - uses: actions/setup-java@v4
         with:
-          java-version: '17'
+          java-version: '21'
           distribution: 'temurin'
 
       - name: Install dependencies & build web app
         run: |
           npm install --legacy-peer-deps
+          npm install --legacy-peer-deps react-is
           npx vite build
 
       - name: Wrap with Capacitor & build Android APK
