@@ -1,0 +1,40 @@
+name: Build Capacitor APK
+
+on:
+  push:
+    branches: [ "main" ]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - uses: actions/setup-java@v4
+        with:
+          java-version: '17'
+          distribution: 'temurin'
+
+      - name: Install dependencies & build web app
+        run: |
+          npm install
+          npm run build
+
+      - name: Wrap with Capacitor & build Android APK
+        run: |
+          npm install @capacitor/core @capacitor/cli @capacitor/android
+          npx cap init HydroPace com.hydropace.app --web-dir dist
+          npx cap add android
+          npx cap sync android
+          cd android && chmod +x gradlew && ./gradlew assembleDebug
+
+      - name: Upload APK Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: hydropace-apk
+          path: android/app/build/outputs/apk/debug/app-debug.apk
